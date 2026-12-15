@@ -1,0 +1,455 @@
+{
+  "_note": "30 editable minion presets (mob=true enables Corrupt Soil bonus). Edit config/skyprofit_minions.json or run /sp minions reset.",
+  "minions": [
+    {
+      "name": "Slime",
+      "tier": 11,
+      "secondsPerAction": 12,
+      "drops": [
+        {
+          "item": "SLIME_BALL",
+          "amount": 1,
+          "compactTo": "ENCHANTED_SLIME_BALL",
+          "ratio": 160
+        }
+      ],
+      "mob": true
+    },
+    {
+      "name": "Snow",
+      "tier": 11,
+      "secondsPerAction": 6.5,
+      "drops": [
+        {
+          "item": "SNOW_BALL",
+          "amount": 4,
+          "compactTo": "ENCHANTED_SNOW_BLOCK",
+          "ratio": 640
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Clay",
+      "tier": 11,
+      "secondsPerAction": 16,
+      "drops": [
+        {
+          "item": "CLAY_BALL",
+          "amount": 4,
+          "compactTo": "ENCHANTED_CLAY_BALL",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Sheep",
+      "tier": 11,
+      "secondsPerAction": 12,
+      "drops": [
+        {
+          "item": "MUTTON",
+          "amount": 1,
+          "compactTo": "ENCHANTED_MUTTON",
+          "ratio": 160
+        },
+        {
+          "item": "WOOL",
+          "amount": 1,
+          "compactTo": "ENCHANTED_WOOL",
+          "ratio": 160
+        }
+      ],
+      "mob": true
+    },
+    {
+      "name": "Tarantula",
+      "tier": 11,
+      "secondsPerAction": 10,
+      "drops": [
+        {
+          "item": "STRING",
+          "amount": 3.16,
+          "compactTo": "ENCHANTED_STRING",
+          "ratio": 192
+        },
+        {
+          "item": "SPIDER_EYE",
+          "amount": 1,
+          "compactTo": "ENCHANTED_SPIDER_EYE",
+          "ratio": 160
+        },
+        {
+          "item": "IRON_INGOT",
+          "amount": 0.2,
+          "compactTo": "ENCHANTED_IRON",
+          "ratio": 160
+        }
+      ],
+      "mob": true
+    },
+    {
+      "name": "Blaze",
+      "tier": 11,
+      "secondsPerAction": 16.5,
+      "drops": [
+        {
+          "item": "BLAZE_ROD",
+          "amount": 1,
+          "compactTo": "ENCHANTED_BLAZE_POWDER",
+          "ratio": 160
+        }
+      ],
+      "mob": true
+    },
+    {
+      "name": "Lapis",
+      "tier": 11,
+      "secondsPerAction": 18,
+      "drops": [
+        {
+          "item": "INK_SACK:4",
+          "amount": 6,
+          "compactTo": "ENCHANTED_LAPIS_LAZULI",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Redstone",
+      "tier": 11,
+      "secondsPerAction": 18,
+      "drops": [
+        {
+          "item": "REDSTONE",
+          "amount": 4.5,
+          "compactTo": "ENCHANTED_REDSTONE",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Diamond",
+      "tier": 11,
+      "secondsPerAction": 15,
+      "drops": [
+        {
+          "item": "DIAMOND",
+          "amount": 1,
+          "compactTo": "ENCHANTED_DIAMOND",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Obsidian",
+      "tier": 11,
+      "secondsPerAction": 24,
+      "drops": [
+        {
+          "item": "OBSIDIAN",
+          "amount": 1,
+          "compactTo": "ENCHANTED_OBSIDIAN",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Glowstone",
+      "tier": 11,
+      "secondsPerAction": 13,
+      "drops": [
+        {
+          "item": "GLOWSTONE_DUST",
+          "amount": 3,
+          "compactTo": "ENCHANTED_GLOWSTONE_DUST",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Quartz",
+      "tier": 11,
+      "secondsPerAction": 11.5,
+      "drops": [
+        {
+          "item": "QUARTZ",
+          "amount": 1,
+          "compactTo": "ENCHANTED_QUARTZ",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Emerald",
+      "tier": 11,
+      "secondsPerAction": 14,
+      "drops": [
+        {
+          "item": "EMERALD",
+          "amount": 1,
+          "compactTo": "ENCHANTED_EMERALD",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Gold",
+      "tier": 11,
+      "secondsPerAction": 11,
+      "drops": [
+        {
+          "item": "GOLD_INGOT",
+          "amount": 1,
+          "compactTo": "ENCHANTED_GOLD",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Iron",
+      "tier": 11,
+      "secondsPerAction": 8,
+      "drops": [
+        {
+          "item": "IRON_INGOT",
+          "amount": 1,
+          "compactTo": "ENCHANTED_IRON",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Coal",
+      "tier": 11,
+      "secondsPerAction": 7,
+      "drops": [
+        {
+          "item": "COAL",
+          "amount": 1,
+          "compactTo": "ENCHANTED_COAL",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Cobblestone",
+      "tier": 11,
+      "secondsPerAction": 7,
+      "drops": [
+        {
+          "item": "COBBLESTONE",
+          "amount": 1,
+          "compactTo": "ENCHANTED_COBBLESTONE",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Mithril",
+      "tier": 11,
+      "secondsPerAction": 43,
+      "drops": [
+        {
+          "item": "MITHRIL_ORE",
+          "amount": 2,
+          "compactTo": "ENCHANTED_MITHRIL",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Magma Cube",
+      "tier": 11,
+      "secondsPerAction": 16,
+      "drops": [
+        {
+          "item": "MAGMA_CREAM",
+          "amount": 1.8,
+          "compactTo": "ENCHANTED_MAGMA_CREAM",
+          "ratio": 160
+        }
+      ],
+      "mob": true
+    },
+    {
+      "name": "Sugar Cane",
+      "tier": 11,
+      "secondsPerAction": 9,
+      "drops": [
+        {
+          "item": "SUGAR_CANE",
+          "amount": 3,
+          "compactTo": "ENCHANTED_SUGAR",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Potato",
+      "tier": 11,
+      "secondsPerAction": 10,
+      "drops": [
+        {
+          "item": "POTATO_ITEM",
+          "amount": 3,
+          "compactTo": "ENCHANTED_POTATO",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Carrot",
+      "tier": 11,
+      "secondsPerAction": 10,
+      "drops": [
+        {
+          "item": "CARROT_ITEM",
+          "amount": 3,
+          "compactTo": "ENCHANTED_CARROT",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Cocoa",
+      "tier": 11,
+      "secondsPerAction": 12,
+      "drops": [
+        {
+          "item": "INK_SACK:3",
+          "amount": 3,
+          "compactTo": "ENCHANTED_COCOA",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Cow",
+      "tier": 11,
+      "secondsPerAction": 12,
+      "drops": [
+        {
+          "item": "LEATHER",
+          "amount": 1,
+          "compactTo": "ENCHANTED_LEATHER",
+          "ratio": 576
+        },
+        {
+          "item": "RAW_BEEF",
+          "amount": 1,
+          "compactTo": "ENCHANTED_RAW_BEEF",
+          "ratio": 160
+        }
+      ],
+      "mob": true
+    },
+    {
+      "name": "Chicken",
+      "tier": 11,
+      "secondsPerAction": 12,
+      "drops": [
+        {
+          "item": "RAW_CHICKEN",
+          "amount": 1,
+          "compactTo": "ENCHANTED_RAW_CHICKEN",
+          "ratio": 160
+        },
+        {
+          "item": "FEATHER",
+          "amount": 1,
+          "compactTo": "ENCHANTED_FEATHER",
+          "ratio": 160
+        }
+      ],
+      "mob": true
+    },
+    {
+      "name": "Ice",
+      "tier": 11,
+      "secondsPerAction": 7,
+      "drops": [
+        {
+          "item": "ICE",
+          "amount": 1,
+          "compactTo": "ENCHANTED_ICE",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Nether Wart",
+      "tier": 11,
+      "secondsPerAction": 27,
+      "drops": [
+        {
+          "item": "NETHER_STALK",
+          "amount": 3,
+          "compactTo": "ENCHANTED_NETHER_STALK",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Melon",
+      "tier": 11,
+      "secondsPerAction": 13,
+      "drops": [
+        {
+          "item": "MELON",
+          "amount": 4.5,
+          "compactTo": "ENCHANTED_MELON",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Pumpkin",
+      "tier": 11,
+      "secondsPerAction": 16,
+      "drops": [
+        {
+          "item": "PUMPKIN",
+          "amount": 1,
+          "compactTo": "ENCHANTED_PUMPKIN",
+          "ratio": 160
+        }
+      ],
+      "mob": false
+    },
+    {
+      "name": "Enderman",
+      "tier": 11,
+      "secondsPerAction": 18,
+      "drops": [
+        {
+          "item": "ENDER_PEARL",
+          "amount": 1,
+          "compactTo": "ENCHANTED_ENDER_PEARL",
+          "ratio": 20
+        }
+      ],
+      "mob": true
+    }
+  ]
+}

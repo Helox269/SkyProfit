@@ -1,0 +1,12 @@
+[
+  {
+    "modid": "skyprofit",
+    "name": "SkyProfit Fakepixel Verified",
+    "description": "Server-ready Fakepixel SkyBlock profit suite: live /bz & /ah scanners, LBIN + Bazaar tooltips, Purse-Aware filter, Undercut Watcher, net Loot Coins/hr, full Experiment Solver, Minion Fuel + Corrupt Soil calc, /sp status diagnostics, and auto-flip loop.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": ["SkyProfit"],
+    "credits": "",
+    "url": ""
+  }
+]

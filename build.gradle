@@ -31,6 +31,8 @@ sourceSets {
     main {
         java {
             srcDirs = ['.']
+            include '*.java'
+            exclude 'build/**', '.gradle/**', 'run/**'
         }
         resources {
             srcDirs = ['.']
@@ -55,6 +57,7 @@ dependencies {
 }
 
 processResources {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
     inputs.property "version", project.version
     inputs.property "mcversion", project.minecraft.version
 
@@ -64,6 +67,6 @@ processResources {
     }
 
     from(sourceSets.main.resources.srcDirs) {
-        exclude 'mcmod.info'
+        include 'minions.json'
     }
 }

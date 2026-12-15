@@ -14,10 +14,10 @@ buildscript {
 apply plugin: 'net.minecraftforge.gradle.forge'
 
 version = "6.3.0"
-group = "com.example.skyprofit"
+group = "com.skyprofit.mod"
 archivesBaseName = "SkyProfit-Fakepixel"
 
-sourceCompatibility = targetCompatibility = '1.8'
+sourceCompatibility = targetCompatibility = 1.8
 compileJava.options.encoding = 'UTF-8'
 
 minecraft {
@@ -25,6 +25,18 @@ minecraft {
     runDir = "run"
     mappings = "stable_22"
     makeObfSourceJar = false
+}
+
+sourceSets {
+    main {
+        java {
+            srcDirs = ['.']
+        }
+        resources {
+            srcDirs = ['.']
+            include 'mcmod.info', 'minions.json'
+        }
+    }
 }
 
 repositories {
@@ -39,6 +51,9 @@ repositories {
     }
 }
 
+dependencies {
+}
+
 processResources {
     inputs.property "version", project.version
     inputs.property "mcversion", project.minecraft.version
@@ -47,6 +62,7 @@ processResources {
         include 'mcmod.info'
         expand 'version': project.version, 'mcversion': project.minecraft.version
     }
+
     from(sourceSets.main.resources.srcDirs) {
         exclude 'mcmod.info'
     }
